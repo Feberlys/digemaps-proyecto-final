@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../digemaps-backend"
+		},
+		{
+			"path": "../digemaps-admin"
+		},
+		{
+			"path": "../digemaps-solicitante"
+		}
+	],
+	"settings": {}
+}
